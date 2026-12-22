@@ -1,1 +1,66 @@
+# 0. Create and enter a safe lab workspace
+mkdir -p ~/os_lab_practice && cd ~/os_lab_practice
 
+# 1. man — View manual/help documentation (press q to quit)
+man ls
+
+# 2. pwd — Print current working directory
+pwd
+
+# 3. ls — List files and directories (including hidden and details)
+ls -la
+
+# 4. cd — Change directory
+mkdir dir_a dir_b
+cd dir_a
+pwd
+cd ..
+
+# 5. mkdir — Create directories (including nested parents)
+mkdir -p project/src project/docs
+
+# 6. rmdir — Remove an empty directory
+rmdir dir_b
+
+# 7. touch — Create empty files (or update timestamps)
+touch notes.txt sample.log
+
+# 8. cp — Copy files (and directories with -r)
+cp notes.txt notes_copy.txt
+cp -r project project_backup
+
+# 9. mv — Rename or move files/directories
+mv notes_copy.txt dir_a/notes_moved.txt
+mv sample.log renamed.log
+
+# 10. rm — Delete files (and directories with -r)
+rm renamed.log
+rm -rf project_backup
+
+# 11. cat — Create/display/combine file contents
+cat << 'EOF' > lines.txt
+Line 1
+Line 2
+Line 3
+Line 4
+Line 5
+Line 6
+Line 7
+Line 8
+Line 9
+Line 10
+Line 11
+Line 12
+EOF
+cat lines.txt
+
+# 12. more — View file contents one screen at a time (Space = next, q = quit)
+more lines.txt
+
+# 13. head — Display first N lines (default 10)
+head lines.txt
+head -n 3 lines.txt
+
+# 14. tail — Display last N lines (default 10)
+tail lines.txt
+tail -n 4 lines.txt
